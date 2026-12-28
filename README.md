@@ -79,6 +79,13 @@ Built responsive web applications with React, Node.js and MongoDB
 
 📄 AI Resume Analyzer (React.js, Node.js, Express.js) Parses PDF resumes and reports ATS score and missing skills using rule-based scoring.
 
+**🌸 PANKH – Organic Period Care (HTML5, CSS3, Vanilla JavaScript)
+Responsive demo storefront for a sanitary pad brand. Live Demo
+
+Product pages with image gallery, zoom lightbox and an interactive 5-layer explorer
+Cart and demo checkout with localStorage, promo codes and delivery validation
+Find Your Pack quiz and a private, browser-only cycle calculator with calendar (.ics) download
+
 **📍 Your Business – City Guide Web App**  
 *React.js, HTML5, CSS3, JavaScript, Bootstrap*  
 - A city guide platform for newcomers to explore categorized attractions like malls, clubs, and temples  
