@@ -2,64 +2,82 @@
 
 <img align='right' src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2pnMHJoam1iY2Y1bW90Y3dncG0yeHNmeWdtNWRxc2R6M2hnMDdndCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/5eLDrEaRGHegx2FeF2/giphy.webp" width="230">
 
-Full Stack Developer | MCA Graduate | Passionate about building responsive, scalable web applications.  
-Skilled in **JavaScript**, **React.js**, **Node.js**, and **MongoDB**, with a strong focus on **UI/UX**, **API development**, and **clean code**.  
+AI Benchmarking & Evaluation | Software Testing | Full Stack (MERN)
+
+I design and review evaluation tasks for frontier AI models (130+ tasks submitted, 92 accepted). My software testing and full-stack background helps me build, test and validate AI-powered applications end to end. 
 
 ---
 
-## 🚀 About Me
-- 🔭 Currently working on **React + Node.js full stack projects**  
-- 🌱 Exploring **System Design**, **Testing (Manual)**, and **Scalable Architectures**  
-- 💬 Ask me about **frontend design, backend logic, RESTful APIs, and debugging**  
-- 🧠 Familiar with **Agile**, **SDLC**, and **Test-Driven Development (TDD)**  
-- ⚡ Fun fact: I love turning complex UI ideas into smooth, pixel-perfect web apps  
-
+🚀 About Me
+🔭 Currently an AI Systems Evaluation Intern & Reviewer at AirDawg Labs
+🧠 I work on evaluation task design, task review and failure-pattern analysis
+💬 Ask me about LLM evaluation, QA, REST APIs and debugging
 ---
 
-## 🛠️ Skills & Technologies  
+🛠️ Skills & Technologies
 
-**💻 Programming Languages**  
-- JavaScript  
+🤖 AI Evaluation & LLMs
 
-**🎨 Frontend**  
-- HTML5, CSS3, React.js, Bootstrap  
+Evaluation Task Design, Task Review, LLM Output Analysis, Failure-Pattern & Edge-Case Analysis, Prompt Engineering, Google Gemini API
 
-**⚙️ Backend**  
-- Node.js, Express.js  
+💻 Programming Languages
 
-**🗄️ Databases**  
-- MySQL, MongoDB  
+Java, JavaScript, SQL
 
-**🧰 Tools & Platforms**  
-- Git, GitHub, Visual Studio Code, Postman  
+🎨 Frontend
 
-**🧪 Testing & QA**  
-- Manual Testing, Functional Testing, Regression Testing, Cross-Browser Testing  
+HTML5, CSS3, React.js
 
-**🔑 Core Concepts**  
-- Responsive Web Design  
-- RESTful API Development  
-- MVC Architecture  
-- UI/UX Principles  
-- System Design & Scalable Architecture  
+⚙️ Backend
 
+Node.js, Express.js, REST APIs
+
+🗄️ Databases
+
+MySQL, MongoDB
+
+🧰 Tools & Platforms
+
+Git, GitHub, Visual Studio Code, Postman, Docker, Linux/Ubuntu
+
+🧪 Testing & QA
+
+Functional Testing, Regression Testing, Black Box & White Box Testing, Cross-Browser Testing, Test Case Design
+
+🔑 Core Concepts
+
+RESTful API Development
+MVC Architecture
+Agile, SDLC & Test-Driven Development
+Debugging
 ---
 
-## 💼 Experience  
+##  💼 Experience
 
-**💻 Full Stack Developer Intern – IBM, Mohali**  
-*(June 2022 – Aug 2022)*  
-- Developed and maintained front-end and back-end for 3+ web applications using HTML, CSS, JavaScript, Node.js, and MongoDB  
-- Built reusable components and implemented responsive UI with optimized backend APIs  
+🔭 AI Systems Evaluation Intern & Reviewer, AirDawg Labs (Remote) | Jul 2026 – Present
 
-**🧪 Software Testing Intern – TIS Digitech, Noida Sector-8**  
-*(Feb 2024 – Apr 2024)*  
-- Performed functional, manual, and regression testing on 4+ web applications  
-- Reduced production bugs by 30% through effective QA practices  
+Design, test and refine AI-agent evaluation tasks for frontier models
+Review submissions for correctness, clarity, realism and guideline adherence
 
+💻 AI Software Developer Intern, Tripzen (Noida, Remote) | Sep 2025 – Jun 2026
+
+Built benchmark datasets with specifications, reference solutions and test cases
+Scored LLM responses against rubrics and documented recurring errors
+
+🧪 Software Testing Intern, TIS Digitech | Feb 2024 – Apr 2024
+
+Performed functional, manual and regression testing on web applications
+
+🌐 Full Stack Developer Intern, IBM (Mohali) | Jun 2022 – Aug 2022
+
+Built responsive web applications with React, Node.js and MongoDB
 ---
 
 ## 💡 Projects  
+
+**🤖 AI Mock Interview (React.js, Node.js, Express.js, MongoDB, Gemini AI, JWT) Gemini generates role-based questions and gives automated feedback on answers.
+
+📄 AI Resume Analyzer (React.js, Node.js, Express.js) Parses PDF resumes and reports ATS score and missing skills using rule-based scoring.
 
 **📍 Your Business – City Guide Web App**  
 *React.js, HTML5, CSS3, JavaScript, Bootstrap*  
