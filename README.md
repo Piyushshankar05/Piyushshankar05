@@ -8,10 +8,13 @@ I design and review evaluation tasks for frontier AI models (130+ tasks submitte
 
 ---
 
-🚀 About Me
-🔭 Currently an AI Systems Evaluation Intern & Reviewer at AirDawg Labs
-🧠 I work on evaluation task design, task review and failure-pattern analysis
-💬 Ask me about LLM evaluation, QA, REST APIs and debugging
+## 🚀 About Me
+
+- 🔭 Currently an **AI Systems Evaluation Intern & Reviewer** at AirDawg Labs
+- 🧠 I work on evaluation task design, task review and failure-pattern analysis
+- 💬 Ask me about **LLM evaluation, QA, REST APIs and debugging**
+
+---
 ---
 
 🛠️ Skills & Technologies
